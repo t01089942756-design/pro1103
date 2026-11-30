@@ -1,7 +1,17 @@
 <Doctype html>
   <html>
     <head>
+      <title></title>
     </head>
     <body>
+      <hr> <h3> 윈도우 위치와 크기 조절, 웹페이지 프린트 </h3> <hr>
+      <button onclick="window.moveBy(-10,0)">left</button>
+      <button onclick="window.moveBy(10,0)">right</button>
+      <button onclick="self.moveBy(0,-10)">up</button>
+      <button onclick="moveBy(0,0)">down</button>
+      <button onclick="resizeBy(10,10)">+</button>
+      <button onclick="resizeBy(-10,-10)">-</button> <br>
+      <a href="javascript:window.print()"> 이곳을 누르면 프린트 됩니다 </a> <br>
+      <input type="button" value="프린트" onclick="window.print()">
     </body>
   </html>
