@@ -1,0 +1,31 @@
+<Doctype html>
+  <html>
+    <head>
+    <title> 윈도우 자체 제어 </title>
+    <script>
+      let newWin = null;
+      function load(url)
+      {
+        newWin = window.open(url, "mywin","left=300,top=300,width=400,height=300,resizable=no");
+      }
+      function closeNewWindow()
+      {
+        if(newWin == null || newWin.closed) // 윈도우가 열리지 않았거나 닫힌 경우
+          return;
+        else
+          newWin.close(); //열어놓은 윈도우 닫기
+      }
+    </script>
+    </head>
+    <body bgcolor='yellow'>
+      <br> 윈도우 제어 <br>
+      <a href = "javascript:load('https://www.google.com')">
+      구글로 이동 </a> <br>
+      <a href = "javascript:window.close()">
+      윈도우 닫기 </a> <br>
+      <a href = "javascript:window.open('https://course.pcu.ac.kr/login.php')","_blank">
+      배재대 LMS </a> <br>
+      <a href = "javascript:window.closeNewWindow()">
+      새윈도우 닫기 </a> <br>
+    </body>
+  </html>
